@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="470" viewBox="0 0 1800 470" role="img" aria-labelledby="title desc">
+<title id="title">InvestAtlas roadmap</title>
+<desc id="desc">A simplified five-stage roadmap showing the MVP platform and core matching as implemented, stabilisation as the current focus, pilot validation next, and expansion later.</desc>
+<rect width="1800" height="470" rx="26" fill="#FFFFFF"/>
+<rect x="1" y="1" width="1798" height="468" rx="25" fill="none" stroke="#DCE4EF" stroke-width="2"/>
+<text x="78" y="70" font-family="Inter, Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#171D29" text-anchor="start">Product roadmap</text>
+<text x="78" y="105" font-family="Inter, Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#64748B" text-anchor="start">Current product maturity and next development stages</text>
+<line x1="120" y1="170" x2="1680" y2="170" stroke="#DCE4EF" stroke-width="5" stroke-linecap="round"/>
+<line x1="170" y1="170" x2="900" y2="170" stroke="#1A56DB" stroke-width="5" stroke-linecap="round"/>
+<circle cx="170" cy="170" r="21" fill="#1A56DB"/>
+<path d="M 162 170 L 168 177 L 180 162" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="116.0" y="208" width="108" height="30" rx="15" fill="#EEF4FF"/><text x="170.0" y="228" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#1A56DB" text-anchor="middle" letter-spacing="0.6">COMPLETED</text>
+<text x="170" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#171D29" text-anchor="middle">MVP Platform</text>
+<circle cx="80" cy="306" r="3.5" fill="#1A56DB"/>
+<text x="92" y="312" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">Registry</text>
+<circle cx="80" cy="340" r="3.5" fill="#1A56DB"/>
+<text x="92" y="346" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">Business profile</text>
+<circle cx="80" cy="374" r="3.5" fill="#1A56DB"/>
+<text x="92" y="380" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">Web interface</text>
+<circle cx="535" cy="170" r="21" fill="#1A56DB"/>
+<path d="M 527 170 L 533 177 L 545 162" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="475.0" y="208" width="120" height="30" rx="15" fill="#EEF4FF"/><text x="535.0" y="228" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#1A56DB" text-anchor="middle" letter-spacing="0.6">IMPLEMENTED</text>
+<text x="535" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#171D29" text-anchor="middle">Core Matching</text>
+<circle cx="445" cy="306" r="3.5" fill="#1A56DB"/>
+<text x="457" y="312" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">Semantic search</text>
+<circle cx="445" cy="340" r="3.5" fill="#1A56DB"/>
+<text x="457" y="346" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">Ranking</text>
+<circle cx="445" cy="374" r="3.5" fill="#1A56DB"/>
+<text x="457" y="380" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">AI assistant</text>
+<circle cx="900" cy="170" r="25" fill="#FFFFFF" stroke="#0F9F9A" stroke-width="5"/>
+<circle cx="900" cy="170" r="9" fill="#0F9F9A"/>
+<rect x="834.0" y="208" width="132" height="30" rx="15" fill="#EAFBF8"/><text x="900.0" y="228" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#0F9F9A" text-anchor="middle" letter-spacing="0.6">CURRENT FOCUS</text>
+<text x="900" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#171D29" text-anchor="middle">Stabilisation</text>
+<circle cx="810" cy="306" r="3.5" fill="#0F9F9A"/>
+<text x="822" y="312" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">Search quality</text>
+<circle cx="810" cy="340" r="3.5" fill="#0F9F9A"/>
+<text x="822" y="346" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">Data quality</text>
+<circle cx="810" cy="374" r="3.5" fill="#0F9F9A"/>
+<text x="822" y="380" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#171D29" text-anchor="start">UX &amp; reliability</text>
+<circle cx="1265" cy="170" r="19" fill="#FFFFFF" stroke="#DCE4EF" stroke-width="4"/>
+<rect x="1232.0" y="208" width="66" height="30" rx="15" fill="#F8FAFC"/><text x="1265.0" y="228" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#94A3B8" text-anchor="middle" letter-spacing="0.6">NEXT</text>
+<text x="1265" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#171D29" text-anchor="middle">Pilot Validation</text>
+<circle cx="1175" cy="306" r="3.5" fill="#94A3B8"/>
+<text x="1187" y="312" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#64748B" text-anchor="start">User testing</text>
+<circle cx="1175" cy="340" r="3.5" fill="#94A3B8"/>
+<text x="1187" y="346" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#64748B" text-anchor="start">Feedback</text>
+<circle cx="1175" cy="374" r="3.5" fill="#94A3B8"/>
+<text x="1187" y="380" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#64748B" text-anchor="start">Quality metrics</text>
+<circle cx="1630" cy="170" r="19" fill="#FFFFFF" stroke="#DCE4EF" stroke-width="4"/>
+<rect x="1595.0" y="208" width="70" height="30" rx="15" fill="#F8FAFC"/><text x="1630.0" y="228" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#94A3B8" text-anchor="middle" letter-spacing="0.6">LATER</text>
+<text x="1630" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#171D29" text-anchor="middle">Expansion</text>
+<circle cx="1540" cy="306" r="3.5" fill="#94A3B8"/>
+<text x="1552" y="312" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#64748B" text-anchor="start">More regions</text>
+<circle cx="1540" cy="340" r="3.5" fill="#94A3B8"/>
+<text x="1552" y="346" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#64748B" text-anchor="start">Integrations</text>
+<circle cx="1540" cy="374" r="3.5" fill="#94A3B8"/>
+<text x="1552" y="380" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#64748B" text-anchor="start">Regional analytics</text>
+<line x1="78" y1="420" x2="1722" y2="420" stroke="#DCE4EF" stroke-width="1"/>
+<text x="78" y="449" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="500" fill="#64748B" text-anchor="start">The platform is operational; the current priority is improving quality, reliability and pilot readiness.</text>
+</svg>
