@@ -68,7 +68,7 @@ The platform, support registry and core matching workflow are already implemente
 - application reliability and performance;
 - readiness for testing with real users.
 
-# Roadmap
+## Product roadmap
 <p align="center">
   <img
     src="./assets/ia_roadmap.png"
